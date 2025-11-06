@@ -1,0 +1,40 @@
+What is the capital of France?
+10
+London
+0
+Paris
+1
+Rome
+0
+Madrid
+0
+What is the capital of Japan?
+15
+Tokyo
+1
+Beijing
+0
+Seoul
+0
+Bangkok
+0
+What is the largest country in the world?
+15
+China
+0
+USA
+0
+Russia
+1
+Canada
+0
+Which continent has the most countries?
+20
+Africa
+1
+Europe
+0
+Asia
+0
+South America
+1

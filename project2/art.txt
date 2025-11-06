@@ -1,0 +1,30 @@
+Who painted the Mona Lisa??
+10
+Vincent van Gogh
+0
+Leonardo da Vinci
+1
+Pablo Picasso
+0
+Michelangelo
+0
+Who is known for the painting “Starry Night”?
+20
+Leonardo da Vinci
+0
+Pablo Picasso
+0
+Vincent van Gogh
+1
+Claude Monet
+0
+Who is known as the “Father of Modern Art”?
+30
+Pablo Picasso
+1
+Michelangelo
+0
+Leonardo da Vinci
+0
+Rembrandt
+0

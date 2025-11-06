@@ -1,0 +1,40 @@
+Which movie features a character named Jack Sparrow?
+15
+Harry Potter
+0
+Pirates of the Caribbean
+1
+The Lord of the Rings
+0
+Star Wars
+0
+Which movie is about a lion named Simba?
+15
+The Lion King
+1
+Finding Nemo
+0
+Toy Story
+0
+Shrek
+0
+Who played Iron Man in the Marvel movies?
+20
+Chris Evans
+0
+Robert Downey Jr
+1
+Chris Hemsworth
+0
+Mark Ruffalo
+0
+Who played Jack in Titanic?
+10
+Leonardo DiCaprio
+1
+Brad Pitt
+0
+Tom Hanks
+0
+Johnny Depp
+0

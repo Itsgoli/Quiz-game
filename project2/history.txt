@@ -1,0 +1,40 @@
+Who was the first President of the United States?
+20
+Abraham Lincoln
+0
+George Washington
+1
+Thomas Jefferson
+0
+John Adams
+0
+Who was the leader of the Soviet Union during World War II?
+20
+Lenin
+0
+Stalin
+1
+Khrushchev
+0
+Trotsky
+0
+In which year did World War II end?
+10
+1945
+1
+1939
+0
+1918
+0
+1950
+0
+When did man first land on the Moon?
+15
+1965
+0
+1969
+1
+1972
+0
+1959
+0
